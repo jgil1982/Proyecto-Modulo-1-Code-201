@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoVenta - Landing</title>
+  <meta name="description" content="Landing page para mi Proyecto Modulo 1" />
+  <!-- Vinculo del CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div class="nav" role="navigation" aria-label="Principal">
+
+        
+       <div class="logo" aria-label="AutoVenta, inicio"><h1>Drive Elite 🚀</h1></div>
+        <nav>
+          <ul>
+            <li><a href="#modelos">Modelos</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#compra">Compra</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <section class="hero" aria-labelledby="hero-title"> <!-- Usamos la clase "hero" para el ancabezado -->
+        <div>
+          <h1 id="hero-title">Tu próximo auto, sin complicaciones</h1>
+          <p>Encuentra modelos eficientes y con garantía. Compra en minutos, soporte real.</p>
+          <a class="cta" href="#compra">Quiero cotizar</a>
+        </div>
+        <img src="https://aeescam.com/sites/default/files/Coche%20futurista%20750_0.jpg" alt="Auto color azul estacionado en un fondo minimalista" width="520" height="300" />
+      </section>
+    </div>
+  </header>
+
+
+  <div class="wrap">
+    <main id="contenido">
+      <!-- Parte lateral izquierda -->
+      <aside aria-label="Filtros rápidos">
+        <h2 style="margin-top:0">Filtra tu auto</h2>
+        <form aria-describedby="ayuda-filtros">
+          <label>
+            <span>Presupuesto máximo</span><br />
+            <input type="number" min="0" placeholder="S/ 50,000" aria-label="Presupuesto máximo" />
+          </label>
+          <br /><br />
+          <label>
+            <span>Combustible</span><br />
+            <select aria-label="Tipo de combustible">
+              <option>Gasolina</option>
+              <option>Diésel</option>
+              <option>Híbrido</option>
+              <option>Eléctrico</option>
+            </select>
+          </label>
+          <p id="ayuda-filtros" class="texto-ayuda">Elige tu tipo de combustible.</p>
+        </form>
+      </aside>
+
+      <!-- Contenido -->
+      <section class="content">
+        <!-- Galería -->
+        <article id="modelos" class="card" aria-labelledby="modelos-title">
+          <h2 id="modelos-title">Modelos destacados</h2>
+          <div class="gallery">
+            <figure>
+              <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&w=600" alt="Sedán compacto color gris" width="400" height="260" />
+              <figcaption>Sedán Compacto — S/ 48,900</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg?auto=compress&w=600" alt="Camioneta SUV color negro" width="400" height="260" />
+              <figcaption>SUV Urbana — S/ 72,500</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&w=600" alt="Auto híbrido color blanco" width="400" height="260" />
+              <figcaption>Híbrido Eficiente — S/ 84,300</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Testimonios -->
+        <article id="testimonios" class="card" aria-labelledby="test-title">
+          <h2 id="test-title">Testimonios</h2>
+          <div class="testimonials">
+            <blockquote>
+              <p>“El servicio pre y post venta es el mejor" Atte. Jorge Gil.</p>
+        <footer>
+    Contacto: contacto@driveelite.com &nbsp;|&nbsp; +51 999 123 456 <br>
+    &copy; 2025 Drive Elite. Todos los derechos reservados.
+  </footer>
+
+  <!-- Ícono flotante de WhatsApp -->
+<a href="https://wa.me/51999999999" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+</a>
+
+</body>
